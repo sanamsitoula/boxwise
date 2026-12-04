@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cardboard box silhouette in Warm Off-White inside 66% safe zone -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M28,36 L54,24 L80,36 L80,72 L54,84 L28,72 Z" />
+    <!-- Top box flaps fold & Amber packing tape -->
+    <path
+        android:fillColor="#E8A33D"
+        android:pathData="M45,28.2 L54,24 L63,28.2 L63,46 L45,46 Z" />
+    <!-- Center crease lines -->
+    <path
+        android:strokeColor="#114B5F"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M28,36 L54,48 L80,36 M54,48 L54,84" />
+    <!-- Magnifier eye badge in lower right -->
+    <path
+        android:fillColor="#0A2342"
+        android:pathData="M65,57 A11,11 0 1,1 64.99,57 Z" />
+    <path
+        android:strokeColor="#FAF6EE"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M65,63 A5.5,5.5 0 1,1 64.99,63 Z M69.2,72.2 L75,78" />
+</vector>
